@@ -22457,7 +22457,12 @@
    "bank": 60,
    "academy": 307
   },
-  "school_score": 74
+  "school_score": 74,
+  "commute_transit": {
+   "gangnam": 54,
+   "gwanghwamun": 39,
+   "yeouido": 26
+  }
  },
  "37.483,126.891": {
   "infra": {
@@ -24626,7 +24631,12 @@
    "bank": 53,
    "academy": 181
   },
-  "school_score": 79
+  "school_score": 79,
+  "commute_transit": {
+   "gangnam": 40,
+   "gwanghwamun": 19,
+   "yeouido": 17
+  }
  },
  "37.659,127.035": {
   "infra": {
@@ -33351,7 +33361,12 @@
    "bank": 14,
    "academy": 42
   },
-  "school_score": 71
+  "school_score": 71,
+  "commute_transit": {
+   "gangnam": 55,
+   "gwanghwamun": 48,
+   "yeouido": 29
+  }
  },
  "37.663,127.046": {
   "infra": {
@@ -34413,7 +34428,12 @@
    "bank": 50,
    "academy": 19
   },
-  "school_score": 76
+  "school_score": 76,
+  "commute_transit": {
+   "gangnam": 18,
+   "gwanghwamun": 11,
+   "yeouido": 18
+  }
  },
  "37.475,126.952": {
   "infra": {
@@ -36042,7 +36062,12 @@
    "bank": 48,
    "academy": 87
   },
-  "school_score": 73
+  "school_score": 73,
+  "commute_transit": {
+   "gangnam": 21,
+   "gwanghwamun": 25,
+   "yeouido": 40
+  }
  },
  "37.570,126.906": {
   "infra": {
@@ -36557,7 +36582,12 @@
    "bank": 68,
    "academy": 225
   },
-  "school_score": 84
+  "school_score": 84,
+  "commute_transit": {
+   "gangnam": 27,
+   "gwanghwamun": 49,
+   "yeouido": 55
+  }
  },
  "37.584,126.906": {
   "infra": {
@@ -37216,7 +37246,12 @@
    "bank": 83,
    "academy": 826
   },
-  "school_score": 86
+  "school_score": 86,
+  "commute_transit": {
+   "gangnam": 53,
+   "gwanghwamun": 36,
+   "yeouido": 58
+  }
  },
  "37.495,127.047": {
   "infra": {
@@ -38498,7 +38533,12 @@
    "bank": 74,
    "academy": 321
   },
-  "school_score": 92
+  "school_score": 92,
+  "commute_transit": {
+   "gangnam": 7,
+   "gwanghwamun": 34,
+   "yeouido": 36
+  }
  },
  "37.501,127.064": {
   "infra": {
@@ -41416,7 +41456,12 @@
    "bank": 92,
    "academy": 126
   },
-  "school_score": 75
+  "school_score": 75,
+  "commute_transit": {
+   "gangnam": 28,
+   "gwanghwamun": 14,
+   "yeouido": 34
+  }
  },
  "37.483,126.942": {
   "infra": {
@@ -43708,7 +43753,12 @@
    "bank": 33,
    "academy": 81
   },
-  "school_score": 65
+  "school_score": 65,
+  "commute_transit": {
+   "gangnam": 33,
+   "gwanghwamun": 32,
+   "yeouido": 50
+  }
  },
  "37.592,127.074": {
   "infra": {
@@ -48119,7 +48169,12 @@
    "bank": 15,
    "academy": 114
   },
-  "school_score": 75
+  "school_score": 75,
+  "commute_transit": {
+   "gangnam": 49,
+   "gwanghwamun": 26,
+   "yeouido": 24
+  }
  },
  "37.626,127.019": {
   "infra": {
@@ -50793,7 +50848,12 @@
    "bank": 63,
    "academy": 388
   },
-  "school_score": 80
+  "school_score": 80,
+  "commute_transit": {
+   "gangnam": 24,
+   "gwanghwamun": 42,
+   "yeouido": 51
+  }
  },
  "37.514,127.116": {
   "infra": {
@@ -51814,7 +51874,12 @@
    "bank": 49,
    "academy": 81
   },
-  "school_score": 78
+  "school_score": 78,
+  "commute_transit": {
+   "gangnam": 40,
+   "gwanghwamun": 37,
+   "yeouido": 16
+  }
  },
  "37.530,126.842": {
   "infra": {
@@ -55579,7 +55644,12 @@
    "bank": 54,
    "academy": 150
   },
-  "school_score": 77
+  "school_score": 77,
+  "commute_transit": {
+   "gangnam": 29,
+   "gwanghwamun": 11,
+   "yeouido": 32
+  }
  },
  "37.598,127.012": {
   "infra": {
@@ -56758,7 +56828,12 @@
    "bank": 90,
    "academy": 848
   },
-  "school_score": 85
+  "school_score": 85,
+  "commute_transit": {
+   "gangnam": 53,
+   "gwanghwamun": 37,
+   "yeouido": 58
+  }
  },
  "37.623,127.085": {
   "infra": {
@@ -57032,7 +57107,12 @@
    "bank": 30,
    "academy": 148
   },
-  "school_score": 85
+  "school_score": 85,
+  "commute_transit": {
+   "gangnam": 49,
+   "gwanghwamun": 32,
+   "yeouido": 54
+  }
  },
  "37.624,127.078": {
   "infra": {
@@ -59399,7 +59479,12 @@
    "bank": 67,
    "academy": 630
   },
-  "school_score": 89
+  "school_score": 89,
+  "commute_transit": {
+   "gangnam": 41,
+   "gwanghwamun": 32,
+   "yeouido": 13
+  }
  },
  "37.527,126.854": {
   "infra": {
@@ -60842,7 +60927,12 @@
    "bank": 43,
    "academy": 194
   },
-  "school_score": 74
+  "school_score": 74,
+  "commute_transit": {
+   "gangnam": 61,
+   "gwanghwamun": 42,
+   "yeouido": 33
+  }
  },
  "37.571,126.819": {
   "infra": {
@@ -63111,7 +63201,12 @@
    "bank": 10,
    "academy": 44
   },
-  "school_score": 72
+  "school_score": 72,
+  "commute_transit": {
+   "gangnam": 31,
+   "gwanghwamun": 40,
+   "yeouido": 21
+  }
  },
  "37.487,126.944": {
   "infra": {
@@ -68280,7 +68375,12 @@
    "bank": 50,
    "academy": 214
   },
-  "school_score": 76
+  "school_score": 76,
+  "commute_transit": {
+   "gangnam": 39,
+   "gwanghwamun": 17,
+   "yeouido": 16
+  }
  },
  "37.576,126.961": {
   "infra": {
@@ -68470,7 +68570,12 @@
    "bank": 30,
    "academy": 86
   },
-  "school_score": 75
+  "school_score": 75,
+  "commute_transit": {
+   "gangnam": 49,
+   "gwanghwamun": 25,
+   "yeouido": 24
+  }
  },
  "37.555,126.848": {
   "infra": {
@@ -69307,7 +69412,12 @@
    "bank": 36,
    "academy": 290
   },
-  "school_score": 82
+  "school_score": 82,
+  "commute_transit": {
+   "gangnam": 56,
+   "gwanghwamun": 39,
+   "yeouido": 61
+  }
  },
  "37.567,127.031": {
   "infra": {
@@ -70849,7 +70959,12 @@
    "bank": 51,
    "academy": 234
   },
-  "school_score": 66
+  "school_score": 66,
+  "commute_transit": {
+   "gangnam": 40,
+   "gwanghwamun": 34,
+   "yeouido": 54
+  }
  },
  "37.650,127.082": {
   "infra": {
@@ -72465,7 +72580,12 @@
    "bank": 43,
    "academy": 714
   },
-  "school_score": 85
+  "school_score": 85,
+  "commute_transit": {
+   "gangnam": 54,
+   "gwanghwamun": 38,
+   "yeouido": 60
+  }
  },
  "37.607,127.097": {
   "infra": {
@@ -72994,7 +73114,12 @@
    "bank": 50,
    "academy": 201
   },
-  "school_score": 69
+  "school_score": 69,
+  "commute_transit": {
+   "gangnam": 40,
+   "gwanghwamun": 33,
+   "yeouido": 53
+  }
  },
  "37.501,126.892": {
   "infra": {
@@ -73071,7 +73196,12 @@
    "bank": 53,
    "academy": 246
   },
-  "school_score": 85
+  "school_score": 85,
+  "commute_transit": {
+   "gangnam": 51,
+   "gwanghwamun": 33,
+   "yeouido": 55
+  }
  },
  "37.517,126.847": {
   "infra": {
@@ -73860,7 +73990,12 @@
    "bank": 53,
    "academy": 168
   },
-  "school_score": 75
+  "school_score": 75,
+  "commute_transit": {
+   "gangnam": 24,
+   "gwanghwamun": 27,
+   "yeouido": 42
+  }
  },
  "37.623,127.086": {
   "infra": {
@@ -74564,7 +74699,12 @@
    "bank": 80,
    "academy": 273
   },
-  "school_score": 72
+  "school_score": 72,
+  "commute_transit": {
+   "gangnam": 26,
+   "gwanghwamun": 23,
+   "yeouido": 40
+  }
  },
  "37.562,126.847": {
   "infra": {
@@ -75148,7 +75288,12 @@
    "bank": 51,
    "academy": 283
   },
-  "school_score": 75
+  "school_score": 75,
+  "commute_transit": {
+   "gangnam": 30,
+   "gwanghwamun": 27,
+   "yeouido": 5
+  }
  },
  "37.476,126.894": {
   "infra": {
@@ -76410,7 +76555,12 @@
    "bank": 37,
    "academy": 251
   },
-  "school_score": 81
+  "school_score": 81,
+  "commute_transit": {
+   "gangnam": 57,
+   "gwanghwamun": 40,
+   "yeouido": 61
+  }
  },
  "37.633,127.051": {
   "infra": {
@@ -76716,7 +76866,12 @@
    "bank": 21,
    "academy": 107
   },
-  "school_score": 84
+  "school_score": 84,
+  "commute_transit": {
+   "gangnam": 50,
+   "gwanghwamun": 32,
+   "yeouido": 53
+  }
  },
  "37.682,127.049": {
   "infra": {
@@ -76815,7 +76970,12 @@
    "bank": 29,
    "academy": 114
   },
-  "school_score": 82
+  "school_score": 82,
+  "commute_transit": {
+   "gangnam": 49,
+   "gwanghwamun": 31,
+   "yeouido": 52
+  }
  },
  "37.487,126.929": {
   "infra": {
@@ -77744,7 +77904,12 @@
    "bank": 10,
    "academy": 73
   },
-  "school_score": 91
+  "school_score": 91,
+  "commute_transit": {
+   "gangnam": 66,
+   "gwanghwamun": 94,
+   "yeouido": 86
+  }
  },
  "37.254,127.015": {
   "infra": {
@@ -81092,7 +81257,12 @@
    "bank": 28,
    "academy": 18
   },
-  "school_score": 93
+  "school_score": 93,
+  "commute_transit": {
+   "gangnam": 37,
+   "gwanghwamun": 65,
+   "yeouido": 60
+  }
  },
  "37.540,127.206": {
   "infra": {
@@ -86888,7 +87058,12 @@
    "bank": 22,
    "academy": 142
   },
-  "school_score": 91
+  "school_score": 91,
+  "commute_transit": {
+   "gangnam": 60,
+   "gwanghwamun": 87,
+   "yeouido": 77
+  }
  },
  "37.275,127.115": {
   "infra": {
@@ -87046,7 +87221,12 @@
    "bank": 20,
    "academy": 185
   },
-  "school_score": 71
+  "school_score": 71,
+  "commute_transit": {
+   "gangnam": 66,
+   "gwanghwamun": 92,
+   "yeouido": 93
+  }
  },
  "37.281,126.997": {
   "infra": {
@@ -93863,7 +94043,12 @@
    "bank": 27,
    "academy": 144
   },
-  "school_score": 91
+  "school_score": 91,
+  "commute_transit": {
+   "gangnam": 62,
+   "gwanghwamun": 89,
+   "yeouido": 79
+  }
  },
  "37.399,126.953": {
   "infra": {
@@ -93901,7 +94086,12 @@
    "bank": 30,
    "academy": 204
   },
-  "school_score": 72
+  "school_score": 72,
+  "commute_transit": {
+   "gangnam": 84,
+   "gwanghwamun": 110,
+   "yeouido": 96
+  }
  },
  "37.419,127.137": {
   "infra": {
@@ -94480,7 +94670,12 @@
    "bank": 24,
    "academy": 214
   },
-  "school_score": 92
+  "school_score": 92,
+  "commute_transit": {
+   "gangnam": 66,
+   "gwanghwamun": 94,
+   "yeouido": 84
+  }
  },
  "37.311,126.838": {
   "infra": {
@@ -95424,7 +95619,12 @@
    "bank": 14,
    "academy": 76
   },
-  "school_score": 90
+  "school_score": 90,
+  "commute_transit": {
+   "gangnam": 68,
+   "gwanghwamun": 95,
+   "yeouido": 87
+  }
  },
  "37.738,127.051": {
   "infra": {
@@ -98310,7 +98510,12 @@
    "bank": 60,
    "academy": 283
   },
-  "school_score": 83
+  "school_score": 83,
+  "commute_transit": {
+   "gangnam": 71,
+   "gwanghwamun": 98,
+   "yeouido": 86
+  }
  },
  "37.667,127.122": {
   "infra": {
@@ -98392,7 +98597,12 @@
    "bank": 46,
    "academy": 167
   },
-  "school_score": 64
+  "school_score": 64,
+  "commute_transit": {
+   "gangnam": 78,
+   "gwanghwamun": 103,
+   "yeouido": 89
+  }
  },
  "37.649,127.243": {
   "infra": {
@@ -98905,7 +99115,12 @@
    "bank": 16,
    "academy": 195
   },
-  "school_score": 79
+  "school_score": 79,
+  "commute_transit": {
+   "gangnam": 46,
+   "gwanghwamun": 43,
+   "yeouido": 62
+  }
  },
  "37.391,126.998": {
   "infra": {
@@ -98916,7 +99131,12 @@
    "bank": 2,
    "academy": 9
   },
-  "school_score": 86
+  "school_score": 86,
+  "commute_transit": {
+   "gangnam": 36,
+   "gwanghwamun": 60,
+   "yeouido": 48
+  }
  },
  "37.484,126.762": {
   "infra": {
@@ -101126,7 +101346,12 @@
    "bank": 24,
    "academy": 130
   },
-  "school_score": 65
+  "school_score": 65,
+  "commute_transit": {
+   "gangnam": 45,
+   "gwanghwamun": 59,
+   "yeouido": 39
+  }
  },
  "37.394,126.927": {
   "infra": {
@@ -103902,7 +104127,12 @@
    "bank": 22,
    "academy": 194
   },
-  "school_score": 80
+  "school_score": 80,
+  "commute_transit": {
+   "gangnam": 48,
+   "gwanghwamun": 44,
+   "yeouido": 64
+  }
  },
  "37.609,127.132": {
   "infra": {
@@ -107294,7 +107524,12 @@
    "bank": 36,
    "academy": 144
   },
-  "school_score": 76
+  "school_score": 76,
+  "commute_transit": {
+   "gangnam": 40,
+   "gwanghwamun": 46,
+   "yeouido": 25
+  }
  },
  "37.356,126.719": {
   "infra": {
@@ -107828,7 +108063,12 @@
    "bank": 23,
    "academy": 203
   },
-  "school_score": 77
+  "school_score": 77,
+  "commute_transit": {
+   "gangnam": 85,
+   "gwanghwamun": 111,
+   "yeouido": 97
+  }
  },
  "37.607,127.150": {
   "infra": {
@@ -108003,7 +108243,12 @@
    "bank": 15,
    "academy": 123
   },
-  "school_score": 75
+  "school_score": 75,
+  "commute_transit": {
+   "gangnam": 86,
+   "gwanghwamun": 112,
+   "yeouido": 99
+  }
  },
  "37.242,127.060": {
   "infra": {
@@ -108041,7 +108286,12 @@
    "bank": 15,
    "academy": 139
   },
-  "school_score": 70
+  "school_score": 70,
+  "commute_transit": {
+   "gangnam": 85,
+   "gwanghwamun": 111,
+   "yeouido": 97
+  }
  },
  "37.715,126.719": {
   "infra": {
@@ -110631,7 +110881,12 @@
    "bank": 60,
    "academy": 378
   },
-  "school_score": 81
+  "school_score": 81,
+  "commute_transit": {
+   "gangnam": 70,
+   "gwanghwamun": 60,
+   "yeouido": 43
+  }
  },
  "36.997,127.142": {
   "infra": {
@@ -110806,7 +111061,12 @@
    "bank": 40,
    "academy": 165
   },
-  "school_score": 76
+  "school_score": 76,
+  "commute_transit": {
+   "gangnam": 52,
+   "gwanghwamun": 50,
+   "yeouido": 69
+  }
  },
  "37.291,126.866": {
   "infra": {
@@ -113854,7 +114114,12 @@
    "bank": 3,
    "academy": 10
   },
-  "school_score": 75
+  "school_score": 75,
+  "commute_transit": {
+   "gangnam": 63,
+   "gwanghwamun": 52,
+   "yeouido": 73
+  }
  },
  "37.303,127.121": {
   "infra": {
@@ -115671,7 +115936,12 @@
    "bank": 16,
    "academy": 152
   },
-  "school_score": 91
+  "school_score": 91,
+  "commute_transit": {
+   "gangnam": 57,
+   "gwanghwamun": 85,
+   "yeouido": 76
+  }
  },
  "37.716,126.734": {
   "infra": {
@@ -115704,7 +115974,12 @@
    "bank": 56,
    "academy": 209
   },
-  "school_score": 88
+  "school_score": 88,
+  "commute_transit": {
+   "gangnam": 80,
+   "gwanghwamun": 107,
+   "yeouido": 96
+  }
  },
  "37.495,126.782": {
   "infra": {
@@ -116635,7 +116910,12 @@
    "bank": 27,
    "academy": 122
   },
-  "school_score": 88
+  "school_score": 88,
+  "commute_transit": {
+   "gangnam": 87,
+   "gwanghwamun": 114,
+   "yeouido": 102
+  }
  },
  "37.656,127.245": {
   "infra": {
@@ -116956,7 +117236,12 @@
    "bank": 34,
    "academy": 206
   },
-  "school_score": 91
+  "school_score": 91,
+  "commute_transit": {
+   "gangnam": 60,
+   "gwanghwamun": 88,
+   "yeouido": 78
+  }
  },
  "37.284,127.640": {
   "infra": {
@@ -117165,7 +117450,12 @@
    "bank": 31,
    "academy": 153
   },
-  "school_score": 87
+  "school_score": 87,
+  "commute_transit": {
+   "gangnam": 71,
+   "gwanghwamun": 99,
+   "yeouido": 91
+  }
  },
  "37.316,127.424": {
   "infra": {
@@ -117467,7 +117757,12 @@
    "bank": 36,
    "academy": 262
   },
-  "school_score": 92
+  "school_score": 92,
+  "commute_transit": {
+   "gangnam": 66,
+   "gwanghwamun": 93,
+   "yeouido": 83
+  }
  },
  "37.430,126.903": {
   "infra": {
@@ -119106,7 +119401,12 @@
    "bank": 55,
    "academy": 143
   },
-  "school_score": 78
+  "school_score": 78,
+  "commute_transit": {
+   "gangnam": 42,
+   "gwanghwamun": 39,
+   "yeouido": 17
+  }
  },
  "37.378,126.957": {
   "infra": {
@@ -119373,7 +119673,12 @@
    "bank": 4,
    "academy": 43
   },
-  "school_score": 74
+  "school_score": 74,
+  "commute_transit": {
+   "gangnam": 67,
+   "gwanghwamun": 92,
+   "yeouido": 95
+  }
  },
  "37.240,127.030": {
   "infra": {
@@ -120702,7 +121007,12 @@
    "bank": 7,
    "academy": 115
   },
-  "school_score": 75
+  "school_score": 75,
+  "commute_transit": {
+   "gangnam": 73,
+   "gwanghwamun": 100,
+   "yeouido": 89
+  }
  },
  "37.042,127.025": {
   "infra": {
@@ -120789,7 +121099,12 @@
    "bank": 50,
    "academy": 132
   },
-  "school_score": 72
+  "school_score": 72,
+  "commute_transit": {
+   "gangnam": 75,
+   "gwanghwamun": 100,
+   "yeouido": 85
+  }
  },
  "37.486,126.811": {
   "infra": {
@@ -122872,7 +123187,12 @@
    "bank": 34,
    "academy": 148
   },
-  "school_score": 79
+  "school_score": 79,
+  "commute_transit": {
+   "gangnam": 78,
+   "gwanghwamun": 106,
+   "yeouido": 96
+  }
  },
  "37.649,126.882": {
   "infra": {
@@ -122938,7 +123258,12 @@
    "bank": 15,
    "academy": 47
   },
-  "school_score": 79
+  "school_score": 79,
+  "commute_transit": {
+   "gangnam": 81,
+   "gwanghwamun": 109,
+   "yeouido": 99
+  }
  },
  "37.396,126.947": {
   "infra": {
@@ -123474,7 +123799,12 @@
    "bank": 60,
    "academy": 253
   },
-  "school_score": 79
+  "school_score": 79,
+  "commute_transit": {
+   "gangnam": 47,
+   "gwanghwamun": 44,
+   "yeouido": 63
+  }
  },
  "37.633,127.204": {
   "infra": {
@@ -124680,7 +125010,12 @@
    "bank": 25,
    "academy": 85
   },
-  "school_score": 87
+  "school_score": 87,
+  "commute_transit": {
+   "gangnam": 86,
+   "gwanghwamun": 113,
+   "yeouido": 102
+  }
  },
  "37.337,126.933": {
   "infra": {
@@ -125250,7 +125585,12 @@
    "bank": 13,
    "academy": 111
   },
-  "school_score": 68
+  "school_score": 68,
+  "commute_transit": {
+   "gangnam": 130,
+   "gwanghwamun": 156,
+   "yeouido": 158
+  }
  },
  "37.619,126.839": {
   "infra": {
@@ -125381,7 +125721,12 @@
    "bank": 24,
    "academy": 84
   },
-  "school_score": 73
+  "school_score": 73,
+  "commute_transit": {
+   "gangnam": 48,
+   "gwanghwamun": 59,
+   "yeouido": 73
+  }
  },
  "37.234,127.053": {
   "infra": {
@@ -125425,7 +125770,12 @@
    "bank": 55,
    "academy": 209
   },
-  "school_score": 79
+  "school_score": 79,
+  "commute_transit": {
+   "gangnam": 49,
+   "gwanghwamun": 47,
+   "yeouido": 66
+  }
  },
  "37.155,127.076": {
   "infra": {
@@ -125743,7 +126093,12 @@
    "bank": 48,
    "academy": 329
   },
-  "school_score": 82
+  "school_score": 82,
+  "commute_transit": {
+   "gangnam": 74,
+   "gwanghwamun": 65,
+   "yeouido": 47
+  }
  },
  "37.285,126.985": {
   "infra": {
@@ -129243,7 +129598,12 @@
    "bank": 13,
    "academy": 103
   },
-  "school_score": 74
+  "school_score": 74,
+  "commute_transit": {
+   "gangnam": 81,
+   "gwanghwamun": 104,
+   "yeouido": 88
+  }
  },
  "37.704,127.196": {
   "infra": {
@@ -129402,7 +129762,12 @@
    "bank": 19,
    "academy": 92
   },
-  "school_score": 89
+  "school_score": 89,
+  "commute_transit": {
+   "gangnam": 43,
+   "gwanghwamun": 65,
+   "yeouido": 50
+  }
  },
  "37.005,127.201": {
   "infra": {
@@ -129627,7 +129992,12 @@
    "bank": 21,
    "academy": 98
   },
-  "school_score": 86
+  "school_score": 86,
+  "commute_transit": {
+   "gangnam": 48,
+   "gwanghwamun": 70,
+   "yeouido": 55
+  }
  },
  "37.641,126.623": {
   "infra": {
@@ -131405,7 +131775,12 @@
    "bank": 10,
    "academy": 59
   },
-  "school_score": 72
+  "school_score": 72,
+  "commute_transit": {
+   "gangnam": 83,
+   "gwanghwamun": 106,
+   "yeouido": 90
+  }
  },
  "37.019,126.914": {
   "infra": {
@@ -134973,7 +135348,12 @@
    "bank": 34,
    "academy": 78
   },
-  "school_score": 78
+  "school_score": 78,
+  "commute_transit": {
+   "gangnam": 48,
+   "gwanghwamun": 67,
+   "yeouido": 49
+  }
  },
  "37.008,127.183": {
   "infra": {
@@ -136620,7 +137000,12 @@
    "bank": 48,
    "academy": 165
   },
-  "school_score": 89
+  "school_score": 89,
+  "commute_transit": {
+   "gangnam": 83,
+   "gwanghwamun": 109,
+   "yeouido": 97
+  }
  },
  "37.690,127.209": {
   "infra": {
@@ -200565,7 +200950,12 @@
    "bank": 25,
    "academy": 95
   },
-  "school_score": 92
+  "school_score": 92,
+  "commute_transit": {
+   "gangnam": 104,
+   "gwanghwamun": 104,
+   "yeouido": 83
+  }
  },
  "37.540,126.638": {
   "infra": {
@@ -241564,7 +241954,12 @@
    "bank": 29,
    "academy": 338
   },
-  "school_score": 88
+  "school_score": 88,
+  "commute_transit": {
+   "gangnam": 86,
+   "gwanghwamun": 112,
+   "yeouido": 100
+  }
  },
  "37.326,127.089": {
   "infra": {
@@ -241750,7 +242145,12 @@
    "bank": 26,
    "academy": 241
   },
-  "school_score": 78
+  "school_score": 78,
+  "commute_transit": {
+   "gangnam": 83,
+   "gwanghwamun": 109,
+   "yeouido": 96
+  }
  },
  "37.398,127.278": {
   "infra": {
@@ -242707,7 +243107,12 @@
    "bank": 31,
    "academy": 185
   },
-  "school_score": 81
+  "school_score": 81,
+  "commute_transit": {
+   "gangnam": 76,
+   "gwanghwamun": 65,
+   "yeouido": 49
+  }
  },
  "37.529,126.699": {
   "infra": {
@@ -246721,5 +247126,27 @@
    "academy": 74
   },
   "school_score": 86
+ },
+ "37.486,126.860": {
+  "infra": {
+   "mart": 5,
+   "conv": 59,
+   "school": 10,
+   "hospital": 159,
+   "bank": 57,
+   "academy": 205
+  },
+  "school_score": 72
+ },
+ "37.719,126.726": {
+  "infra": {
+   "mart": 4,
+   "conv": 15,
+   "school": 10,
+   "hospital": 40,
+   "bank": 11,
+   "academy": 130
+  },
+  "school_score": 66
  }
 }
