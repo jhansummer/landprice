@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:15:17Z",
+  "updated_at": "2026-12-05T23:33:49Z",
   "current_month": "202612",
   "params": {
     "months": 36,
@@ -34,8 +34,8 @@
     "서울": {
       "clusters": [
         {
-          "size": 585,
-          "avg_current_price": 159375.5,
+          "size": 586,
+          "avg_current_price": 159382.25,
           "members": [
             {
               "id": "825002e81b",
@@ -5222,6 +5222,15 @@
               "trade_count": 50
             },
             {
+              "id": "d9e46bcd09",
+              "apt_name": "당산푸르지오",
+              "sigungu": "영등포구",
+              "dong_name": "영등포동8가",
+              "area_m2": 84.98,
+              "current_price": 163333.33333333334,
+              "trade_count": 27
+            },
+            {
               "id": "58d8131149",
               "apt_name": "삼환",
               "sigungu": "영등포구",
@@ -8287,8 +8296,8 @@
           ]
         },
         {
-          "size": 434,
-          "avg_current_price": 137521.63,
+          "size": 435,
+          "avg_current_price": 137580.97,
           "members": [
             {
               "id": "13918de0ee",
@@ -8397,6 +8406,15 @@
               "area_m2": 84.91,
               "current_price": 82266.66666666667,
               "trade_count": 47
+            },
+            {
+              "id": "d9e46bcd09",
+              "apt_name": "당산푸르지오",
+              "sigungu": "영등포구",
+              "dong_name": "영등포동8가",
+              "area_m2": 84.98,
+              "current_price": 163333.33333333334,
+              "trade_count": 27
             },
             {
               "id": "5126488cc3",
@@ -12247,8 +12265,8 @@
           ]
         },
         {
-          "size": 381,
-          "avg_current_price": 140729.53,
+          "size": 382,
+          "avg_current_price": 140788.7,
           "members": [
             {
               "id": "c5f99f568f",
@@ -12366,6 +12384,15 @@
               "area_m2": 84.98,
               "current_price": 134000.0,
               "trade_count": 48
+            },
+            {
+              "id": "d9e46bcd09",
+              "apt_name": "당산푸르지오",
+              "sigungu": "영등포구",
+              "dong_name": "영등포동8가",
+              "area_m2": 84.98,
+              "current_price": 163333.33333333334,
+              "trade_count": 27
             },
             {
               "id": "825002e81b",
@@ -31588,8 +31615,8 @@
           ]
         },
         {
-          "size": 355,
-          "avg_current_price": 145541.85,
+          "size": 356,
+          "avg_current_price": 145591.82,
           "members": [
             {
               "id": "53ed42d1c4",
@@ -31599,6 +31626,15 @@
               "area_m2": 84.68,
               "current_price": 151700.0,
               "trade_count": 21
+            },
+            {
+              "id": "d9e46bcd09",
+              "apt_name": "당산푸르지오",
+              "sigungu": "영등포구",
+              "dong_name": "영등포동8가",
+              "area_m2": 84.98,
+              "current_price": 163333.33333333334,
+              "trade_count": 27
             },
             {
               "id": "58d8131149",
@@ -51622,8 +51658,8 @@
           ]
         },
         {
-          "size": 399,
-          "avg_current_price": 191559.84,
+          "size": 400,
+          "avg_current_price": 191489.27,
           "members": [
             {
               "id": "d8fbbf16ee",
@@ -51849,6 +51885,15 @@
               "area_m2": 84.83,
               "current_price": 142500.0,
               "trade_count": 16
+            },
+            {
+              "id": "d9e46bcd09",
+              "apt_name": "당산푸르지오",
+              "sigungu": "영등포구",
+              "dong_name": "영등포동8가",
+              "area_m2": 84.98,
+              "current_price": 163333.33333333334,
+              "trade_count": 27
             },
             {
               "id": "9bf79b5311",
@@ -87622,12 +87667,12 @@
           "avg_36": 51175.64153439153,
           "compare_avg_recent": 73029.16666666667,
           "compare_avg_36": 50798.78767837101,
-          "cluster_avg": 159375.5,
+          "cluster_avg": 159382.25,
           "gap_pct": -16.39,
           "status": "undervalued",
           "trade_count": 98,
           "recent_3m_trades": 6,
-          "cluster_size": 585,
+          "cluster_size": 586,
           "compare": [
             {
               "id": "17309e672c",
@@ -87655,12 +87700,12 @@
           "avg_36": 60134.25925925925,
           "compare_avg_recent": 83622.22222222223,
           "compare_avg_36": 60974.509803921566,
-          "cluster_avg": 159375.5,
+          "cluster_avg": 159382.25,
           "gap_pct": -14.73,
           "status": "undervalued",
           "trade_count": 18,
           "recent_3m_trades": 2,
-          "cluster_size": 585,
+          "cluster_size": 586,
           "compare": [
             {
               "id": "a13c676658",
@@ -87688,12 +87733,12 @@
           "avg_36": 98802.38095238095,
           "compare_avg_recent": 122358.33333333334,
           "compare_avg_36": 98474.68584656085,
-          "cluster_avg": 159375.5,
+          "cluster_avg": 159382.25,
           "gap_pct": -13.7,
           "status": "undervalued",
           "trade_count": 25,
           "recent_3m_trades": 1,
-          "cluster_size": 585,
+          "cluster_size": 586,
           "compare": [
             {
               "id": "ef1b2983fe",
@@ -87823,12 +87868,12 @@
               "avg_36": 51175.64153439153,
               "compare_avg_recent": 73029.16666666667,
               "compare_avg_36": 50798.78767837101,
-              "cluster_avg": 159375.5,
+              "cluster_avg": 159382.25,
               "gap_pct": -16.39,
               "status": "undervalued",
               "trade_count": 98,
               "recent_3m_trades": 6,
-              "cluster_size": 585,
+              "cluster_size": 586,
               "compare": [
                 {
                   "id": "17309e672c",
@@ -87856,12 +87901,12 @@
               "avg_36": 60134.25925925925,
               "compare_avg_recent": 83622.22222222223,
               "compare_avg_36": 60974.509803921566,
-              "cluster_avg": 159375.5,
+              "cluster_avg": 159382.25,
               "gap_pct": -14.73,
               "status": "undervalued",
               "trade_count": 18,
               "recent_3m_trades": 2,
-              "cluster_size": 585,
+              "cluster_size": 586,
               "compare": [
                 {
                   "id": "a13c676658",
@@ -87889,12 +87934,12 @@
               "avg_36": 51662.5,
               "compare_avg_recent": 68431.25,
               "compare_avg_36": 51712.227833894496,
-              "cluster_avg": 159375.5,
+              "cluster_avg": 159382.25,
               "gap_pct": -12.22,
               "status": "undervalued",
               "trade_count": 17,
               "recent_3m_trades": 1,
-              "cluster_size": 585,
+              "cluster_size": 586,
               "compare": [
                 {
                   "id": "17309e672c",
@@ -87940,12 +87985,12 @@
               "avg_36": 98802.38095238095,
               "compare_avg_recent": 122358.33333333334,
               "compare_avg_36": 98474.68584656085,
-              "cluster_avg": 159375.5,
+              "cluster_avg": 159382.25,
               "gap_pct": -13.7,
               "status": "undervalued",
               "trade_count": 25,
               "recent_3m_trades": 1,
-              "cluster_size": 585,
+              "cluster_size": 586,
               "compare": [
                 {
                   "id": "ef1b2983fe",
@@ -88057,12 +88102,12 @@
               "avg_36": 130502.36111111111,
               "compare_avg_recent": 162000.0,
               "compare_avg_36": 136831.14688552188,
-              "cluster_avg": 159375.5,
+              "cluster_avg": 159382.25,
               "gap_pct": -12.04,
               "status": "undervalued",
               "trade_count": 47,
               "recent_3m_trades": 1,
-              "cluster_size": 585,
+              "cluster_size": 586,
               "compare": [
                 {
                   "id": "d5f3bf5630",
@@ -88149,12 +88194,12 @@
               "avg_36": 118175.0,
               "compare_avg_recent": 146750.0,
               "compare_avg_36": 117855.52457788671,
-              "cluster_avg": 159375.5,
+              "cluster_avg": 159382.25,
               "gap_pct": -9.3,
               "status": "undervalued",
               "trade_count": 28,
               "recent_3m_trades": 1,
-              "cluster_size": 585,
+              "cluster_size": 586,
               "compare": [
                 {
                   "id": "3b8b29c957",
@@ -88246,12 +88291,12 @@
               "avg_36": 174030.55555555553,
               "compare_avg_recent": 195750.0,
               "compare_avg_36": 160907.35449735448,
-              "cluster_avg": 159375.5,
+              "cluster_avg": 159382.25,
               "gap_pct": -10.58,
               "status": "undervalued",
               "trade_count": 24,
               "recent_3m_trades": 1,
-              "cluster_size": 585,
+              "cluster_size": 586,
               "compare": [
                 {
                   "id": "db78c00765",
@@ -88435,12 +88480,12 @@
               "avg_36": 231245.16129032258,
               "compare_avg_recent": 271166.6666666666,
               "compare_avg_36": 233105.6862745098,
-              "cluster_avg": 159375.5,
+              "cluster_avg": 159382.25,
               "gap_pct": -7.38,
               "status": "undervalued",
               "trade_count": 24,
               "recent_3m_trades": 1,
-              "cluster_size": 585,
+              "cluster_size": 586,
               "compare": [
                 {
                   "id": "0de2ee5b54",
@@ -104716,7 +104761,7 @@
               "dong_name": "비산동",
               "area_m2": 41.265,
               "current_price": 59666.666666666664,
-              "trade_count": 80
+              "trade_count": 79
             },
             {
               "id": "132c2c3e0f",
@@ -105259,7 +105304,7 @@
         },
         {
           "size": 100,
-          "avg_current_price": 85778.38,
+          "avg_current_price": 85779.38,
           "members": [
             {
               "id": "cedb686cc9",
@@ -105460,6 +105505,15 @@
               "trade_count": 142
             },
             {
+              "id": "0c6bac6fb7",
+              "apt_name": "모아미래도1단지아파트",
+              "sigungu": "용인시기흥구",
+              "dong_name": "동백동",
+              "area_m2": 59.735,
+              "current_price": 50175.0,
+              "trade_count": 194
+            },
+            {
               "id": "a0d869d6a9",
               "apt_name": "신흥덕롯데캐슬레이시티",
               "sigungu": "용인시기흥구",
@@ -105568,15 +105622,6 @@
               "trade_count": 30
             },
             {
-              "id": "0c6bac6fb7",
-              "apt_name": "모아미래도1단지아파트",
-              "sigungu": "용인시기흥구",
-              "dong_name": "동백동",
-              "area_m2": 59.735,
-              "current_price": 50200.0,
-              "trade_count": 193
-            },
-            {
               "id": "9ab04ca903",
               "apt_name": "신흥덕롯데캐슬레이시티",
               "sigungu": "용인시기흥구",
@@ -105600,8 +105645,8 @@
               "sigungu": "용인시기흥구",
               "dong_name": "신갈동",
               "area_m2": 59.959,
-              "current_price": 69500.0,
-              "trade_count": 106
+              "current_price": 69625.0,
+              "trade_count": 107
             },
             {
               "id": "6ab91b2d9a",
@@ -114995,52 +115040,6 @@
               ]
             },
             {
-              "id": "13213a3268",
-              "apt_name": "샛별한양6(고층1109-4)",
-              "sigungu": "안양시동안구",
-              "dong_name": "비산동",
-              "area_m2": 35.1,
-              "current_price": 47100.0,
-              "recent_avg": 49566.666666666664,
-              "avg_36": 37633.31790123457,
-              "compare_avg_recent": 60862.22222222222,
-              "compare_avg_36": 41092.0787037037,
-              "cluster_avg": 99548.83,
-              "gap_pct": -10.14,
-              "status": "undervalued",
-              "trade_count": 101,
-              "recent_3m_trades": 9,
-              "cluster_size": 169,
-              "compare": [
-                {
-                  "id": "cb3d1c5232",
-                  "apt_name": "샛별한양4-3",
-                  "sigungu": "안양시동안구",
-                  "dong_name": "비산동",
-                  "area_m2": 41.265,
-                  "current_price": 59666.666666666664,
-                  "recent_avg": 59724.44444444444,
-                  "avg_36": 40210.569444444445,
-                  "trade_count": 80,
-                  "corr": 0.926,
-                  "hist_diff_pct": 6.24
-                },
-                {
-                  "id": "6c05915a44",
-                  "apt_name": "샛별마을한양4-1",
-                  "sigungu": "안양시동안구",
-                  "dong_name": "비산동",
-                  "area_m2": 41.265,
-                  "current_price": 62000.0,
-                  "recent_avg": 62000.0,
-                  "avg_36": 41973.587962962956,
-                  "trade_count": 68,
-                  "corr": 0.908,
-                  "hist_diff_pct": 9.9
-                }
-              ]
-            },
-            {
               "id": "7fe6ab3ad2",
               "apt_name": "충무주공(872)",
               "sigungu": "군포시",
@@ -115070,6 +115069,52 @@
                   "trade_count": 170,
                   "corr": 0.952,
                   "hist_diff_pct": 8.65
+                }
+              ]
+            },
+            {
+              "id": "13213a3268",
+              "apt_name": "샛별한양6(고층1109-4)",
+              "sigungu": "안양시동안구",
+              "dong_name": "비산동",
+              "area_m2": 35.1,
+              "current_price": 47100.0,
+              "recent_avg": 49566.666666666664,
+              "avg_36": 37633.31790123457,
+              "compare_avg_recent": 60793.05555555555,
+              "compare_avg_36": 41086.31481481481,
+              "cluster_avg": 99548.83,
+              "gap_pct": -10.06,
+              "status": "undervalued",
+              "trade_count": 101,
+              "recent_3m_trades": 9,
+              "cluster_size": 169,
+              "compare": [
+                {
+                  "id": "cb3d1c5232",
+                  "apt_name": "샛별한양4-3",
+                  "sigungu": "안양시동안구",
+                  "dong_name": "비산동",
+                  "area_m2": 41.265,
+                  "current_price": 59666.666666666664,
+                  "recent_avg": 59586.1111111111,
+                  "avg_36": 40199.041666666664,
+                  "trade_count": 79,
+                  "corr": 0.924,
+                  "hist_diff_pct": 6.23
+                },
+                {
+                  "id": "6c05915a44",
+                  "apt_name": "샛별마을한양4-1",
+                  "sigungu": "안양시동안구",
+                  "dong_name": "비산동",
+                  "area_m2": 41.265,
+                  "current_price": 62000.0,
+                  "recent_avg": 62000.0,
+                  "avg_36": 41973.587962962956,
+                  "trade_count": 68,
+                  "corr": 0.908,
+                  "hist_diff_pct": 9.9
                 }
               ]
             }
