@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:33:49Z",
+  "updated_at": "2026-12-06T23:48:23Z",
   "current_month": "202612",
   "params": {
     "months": 36,
@@ -91726,7 +91726,7 @@
         },
         {
           "size": 37,
-          "avg_current_price": 66207.7,
+          "avg_current_price": 66266.26,
           "members": [
             {
               "id": "0709893dd4",
@@ -91756,13 +91756,49 @@
               "trade_count": 89
             },
             {
+              "id": "6d503c1af8",
+              "apt_name": "호반 써밋 수원",
+              "sigungu": "수원시권선구",
+              "dong_name": "금곡동",
+              "area_m2": 84.9843,
+              "current_price": 96150.0,
+              "trade_count": 79
+            },
+            {
+              "id": "3daf527296",
+              "apt_name": "권선자이e편한세상",
+              "sigungu": "수원시권선구",
+              "dong_name": "권선동",
+              "area_m2": 84.9813,
+              "current_price": 72800.0,
+              "trade_count": 37
+            },
+            {
+              "id": "93d786095b",
+              "apt_name": "극동스타클래스",
+              "sigungu": "수원시권선구",
+              "dong_name": "호매실동",
+              "area_m2": 84.97,
+              "current_price": 73900.0,
+              "trade_count": 26
+            },
+            {
               "id": "758cc6ada0",
               "apt_name": "호매실스위첸",
               "sigungu": "수원시권선구",
               "dong_name": "호매실동",
               "area_m2": 59.9,
-              "current_price": 52333.333333333336,
-              "trade_count": 135
+              "current_price": 55000.0,
+              "trade_count": 136
+            },
+            {
+              "id": "cf228100da",
+              "apt_name": "수원역해모로아파트(수원센트럴타운1단지)",
+              "sigungu": "수원시권선구",
+              "dong_name": "세류동",
+              "area_m2": 59.96,
+              "current_price": 61400.0,
+              "trade_count": 17
             },
             {
               "id": "426e996ad7",
@@ -91900,42 +91936,6 @@
               "trade_count": 48
             },
             {
-              "id": "cf228100da",
-              "apt_name": "수원역해모로아파트(수원센트럴타운1단지)",
-              "sigungu": "수원시권선구",
-              "dong_name": "세류동",
-              "area_m2": 59.96,
-              "current_price": 61400.0,
-              "trade_count": 17
-            },
-            {
-              "id": "6d503c1af8",
-              "apt_name": "호반 써밋 수원",
-              "sigungu": "수원시권선구",
-              "dong_name": "금곡동",
-              "area_m2": 84.9843,
-              "current_price": 96150.0,
-              "trade_count": 79
-            },
-            {
-              "id": "3daf527296",
-              "apt_name": "권선자이e편한세상",
-              "sigungu": "수원시권선구",
-              "dong_name": "권선동",
-              "area_m2": 84.9813,
-              "current_price": 72800.0,
-              "trade_count": 37
-            },
-            {
-              "id": "93d786095b",
-              "apt_name": "극동스타클래스",
-              "sigungu": "수원시권선구",
-              "dong_name": "호매실동",
-              "area_m2": 84.97,
-              "current_price": 73900.0,
-              "trade_count": 26
-            },
-            {
               "id": "ae9a203df3",
               "apt_name": "코오롱하늘채",
               "sigungu": "수원시권선구",
@@ -91959,8 +91959,8 @@
               "sigungu": "수원시권선구",
               "dong_name": "권선동",
               "area_m2": 84.9441,
-              "current_price": 77000.0,
-              "trade_count": 91
+              "current_price": 76500.0,
+              "trade_count": 92
             },
             {
               "id": "ae7b454eb8",
@@ -95095,7 +95095,7 @@
         },
         {
           "size": 20,
-          "avg_current_price": 78051.86,
+          "avg_current_price": 78164.36,
           "members": [
             {
               "id": "7c826858fc",
@@ -95211,8 +95211,8 @@
               "sigungu": "수원시장안구",
               "dong_name": "정자동",
               "area_m2": 84.76,
-              "current_price": 149500.0,
-              "trade_count": 61
+              "current_price": 151750.0,
+              "trade_count": 62
             },
             {
               "id": "413ba8eed8",
@@ -98157,8 +98157,8 @@
           ]
         },
         {
-          "size": 216,
-          "avg_current_price": 113624.2,
+          "size": 217,
+          "avg_current_price": 113602.08,
           "members": [
             {
               "id": "31d959e80e",
@@ -98589,8 +98589,8 @@
               "sigungu": "용인시수지구",
               "dong_name": "풍덕천동",
               "area_m2": 59.61,
-              "current_price": 85643.75,
-              "trade_count": 237
+              "current_price": 85752.94117647059,
+              "trade_count": 238
             },
             {
               "id": "38e4b16870",
@@ -98609,15 +98609,6 @@
               "area_m2": 59.9864,
               "current_price": 74000.0,
               "trade_count": 72
-            },
-            {
-              "id": "f22dab2c78",
-              "apt_name": "벽산블루밍",
-              "sigungu": "용인시수지구",
-              "dong_name": "상현동",
-              "area_m2": 59.955,
-              "current_price": 90933.33333333333,
-              "trade_count": 67
             },
             {
               "id": "de5c32eb60",
@@ -98728,6 +98719,15 @@
               "trade_count": 119
             },
             {
+              "id": "1c5148142b",
+              "apt_name": "한성",
+              "sigungu": "용인시수지구",
+              "dong_name": "풍덕천동",
+              "area_m2": 59.54,
+              "current_price": 132750.0,
+              "trade_count": 115
+            },
+            {
               "id": "9ecf54b999",
               "apt_name": "동아아파트",
               "sigungu": "용인시수지구",
@@ -98746,31 +98746,13 @@
               "trade_count": 46
             },
             {
-              "id": "8789e830b7",
-              "apt_name": "동천파크자이",
-              "sigungu": "용인시수지구",
-              "dong_name": "동천동",
-              "area_m2": 61.7517,
-              "current_price": 98250.0,
-              "trade_count": 29
-            },
-            {
-              "id": "1c5148142b",
-              "apt_name": "한성",
-              "sigungu": "용인시수지구",
-              "dong_name": "풍덕천동",
-              "area_m2": 59.54,
-              "current_price": 133500.0,
-              "trade_count": 114
-            },
-            {
               "id": "81281f8778",
               "apt_name": "신정7단지(상록)공무원",
               "sigungu": "용인시수지구",
               "dong_name": "풍덕천동",
               "area_m2": 59.405,
-              "current_price": 123500.0,
-              "trade_count": 101
+              "current_price": 126300.0,
+              "trade_count": 103
             },
             {
               "id": "aee0778805",
@@ -98798,6 +98780,24 @@
               "area_m2": 84.8,
               "current_price": 113750.0,
               "trade_count": 31
+            },
+            {
+              "id": "8789e830b7",
+              "apt_name": "동천파크자이",
+              "sigungu": "용인시수지구",
+              "dong_name": "동천동",
+              "area_m2": 61.7517,
+              "current_price": 98250.0,
+              "trade_count": 29
+            },
+            {
+              "id": "dcc8a0b350",
+              "apt_name": "한국",
+              "sigungu": "용인시수지구",
+              "dong_name": "풍덕천동",
+              "area_m2": 62.26,
+              "current_price": 113800.0,
+              "trade_count": 36
             },
             {
               "id": "0195f9a708",
@@ -98881,15 +98881,6 @@
               "trade_count": 17
             },
             {
-              "id": "4bf3806fbd",
-              "apt_name": "동천파크자이",
-              "sigungu": "용인시수지구",
-              "dong_name": "동천동",
-              "area_m2": 61.8481,
-              "current_price": 95250.0,
-              "trade_count": 17
-            },
-            {
               "id": "be04ed5309",
               "apt_name": "성복역리버파크",
               "sigungu": "용인시수지구",
@@ -98926,6 +98917,15 @@
               "trade_count": 60
             },
             {
+              "id": "f22dab2c78",
+              "apt_name": "벽산블루밍",
+              "sigungu": "용인시수지구",
+              "dong_name": "상현동",
+              "area_m2": 59.955,
+              "current_price": 96000.0,
+              "trade_count": 68
+            },
+            {
               "id": "973b263959",
               "apt_name": "도담마을아이파크",
               "sigungu": "용인시수지구",
@@ -98953,13 +98953,13 @@
               "trade_count": 46
             },
             {
-              "id": "dcc8a0b350",
-              "apt_name": "한국",
+              "id": "4bf3806fbd",
+              "apt_name": "동천파크자이",
               "sigungu": "용인시수지구",
-              "dong_name": "풍덕천동",
-              "area_m2": 62.26,
-              "current_price": 114000.0,
-              "trade_count": 35
+              "dong_name": "동천동",
+              "area_m2": 61.8481,
+              "current_price": 102000.0,
+              "trade_count": 18
             },
             {
               "id": "c8b271d35d",
@@ -98969,15 +98969,6 @@
               "area_m2": 60.03,
               "current_price": 107400.0,
               "trade_count": 92
-            },
-            {
-              "id": "0cb445ebae",
-              "apt_name": "현암마을동성2차",
-              "sigungu": "용인시수지구",
-              "dong_name": "죽전동",
-              "area_m2": 60.0,
-              "current_price": 102575.0,
-              "trade_count": 86
             },
             {
               "id": "27b4384f69",
@@ -99052,6 +99043,15 @@
               "trade_count": 16
             },
             {
+              "id": "0cb445ebae",
+              "apt_name": "현암마을동성2차",
+              "sigungu": "용인시수지구",
+              "dong_name": "죽전동",
+              "area_m2": 60.0,
+              "current_price": 104500.0,
+              "trade_count": 87
+            },
+            {
               "id": "7d529a54c9",
               "apt_name": "벽산블루밍3단지(301동)",
               "sigungu": "용인시수지구",
@@ -99088,22 +99088,13 @@
               "trade_count": 22
             },
             {
-              "id": "312d31461a",
-              "apt_name": "한국",
+              "id": "7c649f9dbf",
+              "apt_name": "현대",
               "sigungu": "용인시수지구",
               "dong_name": "풍덕천동",
-              "area_m2": 84.36,
-              "current_price": 115000.0,
-              "trade_count": 50
-            },
-            {
-              "id": "b27c1ea93d",
-              "apt_name": "동천마을현대홈타운1차",
-              "sigungu": "용인시수지구",
-              "dong_name": "동천동",
-              "area_m2": 84.966,
-              "current_price": 107000.0,
-              "trade_count": 83
+              "area_m2": 84.51,
+              "current_price": 134250.0,
+              "trade_count": 161
             },
             {
               "id": "8c31daac74",
@@ -99122,6 +99113,33 @@
               "area_m2": 116.7301,
               "current_price": 112000.0,
               "trade_count": 35
+            },
+            {
+              "id": "ace0647936",
+              "apt_name": "보뜨랑벽산",
+              "sigungu": "용인시수지구",
+              "dong_name": "동천동",
+              "area_m2": 84.98,
+              "current_price": 90800.0,
+              "trade_count": 33
+            },
+            {
+              "id": "312d31461a",
+              "apt_name": "한국",
+              "sigungu": "용인시수지구",
+              "dong_name": "풍덕천동",
+              "area_m2": 84.36,
+              "current_price": 115000.0,
+              "trade_count": 50
+            },
+            {
+              "id": "b27c1ea93d",
+              "apt_name": "동천마을현대홈타운1차",
+              "sigungu": "용인시수지구",
+              "dong_name": "동천동",
+              "area_m2": 84.966,
+              "current_price": 107000.0,
+              "trade_count": 83
             },
             {
               "id": "e1abc93340",
@@ -99250,15 +99268,6 @@
               "trade_count": 65
             },
             {
-              "id": "ace0647936",
-              "apt_name": "보뜨랑벽산",
-              "sigungu": "용인시수지구",
-              "dong_name": "동천동",
-              "area_m2": 84.98,
-              "current_price": 90800.0,
-              "trade_count": 33
-            },
-            {
               "id": "7503b42bbb",
               "apt_name": "서홍마을4",
               "sigungu": "용인시수지구",
@@ -99385,6 +99394,15 @@
               "trade_count": 31
             },
             {
+              "id": "8c8cfd5b4c",
+              "apt_name": "현암마을대우넷씨빌",
+              "sigungu": "용인시수지구",
+              "dong_name": "죽전동",
+              "area_m2": 83.91,
+              "current_price": 90000.0,
+              "trade_count": 15
+            },
+            {
               "id": "cb038de314",
               "apt_name": "성복역롯데캐슬파크나인",
               "sigungu": "용인시수지구",
@@ -99392,24 +99410,6 @@
               "area_m2": 84.91,
               "current_price": 149833.33333333334,
               "trade_count": 53
-            },
-            {
-              "id": "08d3b37cbf",
-              "apt_name": "래미안이스트팰리스3단지",
-              "sigungu": "용인시수지구",
-              "dong_name": "동천동",
-              "area_m2": 84.99,
-              "current_price": 130000.0,
-              "trade_count": 63
-            },
-            {
-              "id": "7c649f9dbf",
-              "apt_name": "현대",
-              "sigungu": "용인시수지구",
-              "dong_name": "풍덕천동",
-              "area_m2": 84.51,
-              "current_price": 137666.66666666666,
-              "trade_count": 160
             },
             {
               "id": "cc42a77916",
@@ -99437,6 +99437,15 @@
               "area_m2": 84.98,
               "current_price": 130400.0,
               "trade_count": 68
+            },
+            {
+              "id": "87b8a91e0a",
+              "apt_name": "동천디이스트",
+              "sigungu": "용인시수지구",
+              "dong_name": "동천동",
+              "area_m2": 84.911,
+              "current_price": 128166.66666666667,
+              "trade_count": 236
             },
             {
               "id": "feaf144769",
@@ -99520,15 +99529,6 @@
               "trade_count": 22
             },
             {
-              "id": "c811fedd8f",
-              "apt_name": "더샵동천포레스트",
-              "sigungu": "용인시수지구",
-              "dong_name": "동천동",
-              "area_m2": 84.8668,
-              "current_price": 100500.0,
-              "trade_count": 67
-            },
-            {
               "id": "f3d946d348",
               "apt_name": "상현마을현대성우3차",
               "sigungu": "용인시수지구",
@@ -99556,6 +99556,15 @@
               "trade_count": 15
             },
             {
+              "id": "08d3b37cbf",
+              "apt_name": "래미안이스트팰리스3단지",
+              "sigungu": "용인시수지구",
+              "dong_name": "동천동",
+              "area_m2": 84.99,
+              "current_price": 133000.0,
+              "trade_count": 64
+            },
+            {
               "id": "5669170df3",
               "apt_name": "만현마을1단지롯데캐슬",
               "sigungu": "용인시수지구",
@@ -99563,15 +99572,6 @@
               "area_m2": 84.946,
               "current_price": 105000.0,
               "trade_count": 53
-            },
-            {
-              "id": "87b8a91e0a",
-              "apt_name": "동천디이스트",
-              "sigungu": "용인시수지구",
-              "dong_name": "동천동",
-              "area_m2": 84.911,
-              "current_price": 128125.0,
-              "trade_count": 234
             },
             {
               "id": "3bbfa608b0",
@@ -99734,6 +99734,15 @@
               "area_m2": 84.9133,
               "current_price": 115625.0,
               "trade_count": 112
+            },
+            {
+              "id": "c811fedd8f",
+              "apt_name": "더샵동천포레스트",
+              "sigungu": "용인시수지구",
+              "dong_name": "동천동",
+              "area_m2": 84.8668,
+              "current_price": 104000.0,
+              "trade_count": 68
             },
             {
               "id": "9e0cc1f6ac",
@@ -100108,7 +100117,7 @@
         },
         {
           "size": 2,
-          "avg_current_price": 110075.0,
+          "avg_current_price": 111225.0,
           "members": [
             {
               "id": "de1c20567d",
@@ -100116,8 +100125,8 @@
               "sigungu": "용인시수지구",
               "dong_name": "동천동",
               "area_m2": 78.2273,
-              "current_price": 129700.0,
-              "trade_count": 79
+              "current_price": 132000.0,
+              "trade_count": 80
             },
             {
               "id": "3551755736",
@@ -106597,7 +106606,7 @@
         },
         {
           "size": 142,
-          "avg_current_price": 114054.96,
+          "avg_current_price": 114171.36,
           "members": [
             {
               "id": "8776622b22",
@@ -106614,8 +106623,8 @@
               "sigungu": "수원시영통구",
               "dong_name": "영통동",
               "area_m2": 59.99,
-              "current_price": 66971.42857142857,
-              "trade_count": 525
+              "current_price": 66987.5,
+              "trade_count": 527
             },
             {
               "id": "516e451d53",
@@ -106663,6 +106672,15 @@
               "trade_count": 49
             },
             {
+              "id": "300b88c7af",
+              "apt_name": "벽적골주공휴먼시아8단지",
+              "sigungu": "수원시영통구",
+              "dong_name": "영통동",
+              "area_m2": 59.99,
+              "current_price": 52000.0,
+              "trade_count": 204
+            },
+            {
               "id": "03f2af6f23",
               "apt_name": "황골마을(쌍용)",
               "sigungu": "수원시영통구",
@@ -106679,15 +106697,6 @@
               "area_m2": 59.95,
               "current_price": 55950.0,
               "trade_count": 44
-            },
-            {
-              "id": "300b88c7af",
-              "apt_name": "벽적골주공휴먼시아8단지",
-              "sigungu": "수원시영통구",
-              "dong_name": "영통동",
-              "area_m2": 59.99,
-              "current_price": 54214.28571428572,
-              "trade_count": 203
             },
             {
               "id": "f4c07fb6d4",
@@ -106886,15 +106895,6 @@
               "area_m2": 59.5477,
               "current_price": 81700.0,
               "trade_count": 56
-            },
-            {
-              "id": "649f0d93ff",
-              "apt_name": "원천레이크파크",
-              "sigungu": "수원시영통구",
-              "dong_name": "원천동",
-              "area_m2": 59.8,
-              "current_price": 54733.333333333336,
-              "trade_count": 44
             },
             {
               "id": "7bfdc0d25a",
@@ -107122,15 +107122,6 @@
               "trade_count": 35
             },
             {
-              "id": "42cdb0fd6d",
-              "apt_name": "광교더포레스트",
-              "sigungu": "수원시영통구",
-              "dong_name": "하동",
-              "area_m2": 84.81,
-              "current_price": 102600.0,
-              "trade_count": 138
-            },
-            {
               "id": "b62f26a192",
               "apt_name": "광교 해모로 아파트",
               "sigungu": "수원시영통구",
@@ -107147,6 +107138,15 @@
               "area_m2": 84.96,
               "current_price": 99000.0,
               "trade_count": 81
+            },
+            {
+              "id": "42cdb0fd6d",
+              "apt_name": "광교더포레스트",
+              "sigungu": "수원시영통구",
+              "dong_name": "하동",
+              "area_m2": 84.81,
+              "current_price": 104000.0,
+              "trade_count": 139
             },
             {
               "id": "d6ddcddd76",
@@ -107181,8 +107181,8 @@
               "sigungu": "수원시영통구",
               "dong_name": "이의동",
               "area_m2": 84.55,
-              "current_price": 212000.0,
-              "trade_count": 22
+              "current_price": 216500.0,
+              "trade_count": 23
             },
             {
               "id": "7e04d99db8",
@@ -107428,13 +107428,31 @@
               "trade_count": 34
             },
             {
+              "id": "e2c2ec12e3",
+              "apt_name": "황골마을(쌍용)",
+              "sigungu": "수원시영통구",
+              "dong_name": "영통동",
+              "area_m2": 59.8,
+              "current_price": 64900.0,
+              "trade_count": 87
+            },
+            {
+              "id": "f78d67176b",
+              "apt_name": "신나무실신성",
+              "sigungu": "수원시영통구",
+              "dong_name": "영통동",
+              "area_m2": 59.965,
+              "current_price": 58000.0,
+              "trade_count": 97
+            },
+            {
               "id": "13157b816f",
               "apt_name": "e편한세상영통2차(1단지)",
               "sigungu": "수원시영통구",
               "dong_name": "망포동",
               "area_m2": 74.5822,
-              "current_price": 77950.0,
-              "trade_count": 52
+              "current_price": 82000.0,
+              "trade_count": 53
             },
             {
               "id": "688574d60d",
@@ -107446,31 +107464,13 @@
               "trade_count": 39
             },
             {
-              "id": "e2c2ec12e3",
-              "apt_name": "황골마을(쌍용)",
-              "sigungu": "수원시영통구",
-              "dong_name": "영통동",
-              "area_m2": 59.8,
-              "current_price": 64900.0,
-              "trade_count": 87
-            },
-            {
-              "id": "bac121d66c",
+              "id": "649f0d93ff",
               "apt_name": "원천레이크파크",
               "sigungu": "수원시영통구",
               "dong_name": "원천동",
-              "area_m2": 59.99,
-              "current_price": 58387.5,
-              "trade_count": 112
-            },
-            {
-              "id": "f78d67176b",
-              "apt_name": "신나무실신성",
-              "sigungu": "수원시영통구",
-              "dong_name": "영통동",
-              "area_m2": 59.965,
-              "current_price": 58000.0,
-              "trade_count": 97
+              "area_m2": 59.8,
+              "current_price": 60000.0,
+              "trade_count": 45
             },
             {
               "id": "975158e665",
@@ -107527,15 +107527,6 @@
               "trade_count": 51
             },
             {
-              "id": "ef573479b4",
-              "apt_name": "벽적골9단지주공",
-              "sigungu": "수원시영통구",
-              "dong_name": "영통동",
-              "area_m2": 59.39,
-              "current_price": 75214.28571428571,
-              "trade_count": 311
-            },
-            {
               "id": "81c782f0bf",
               "apt_name": "매탄위브하늘채",
               "sigungu": "수원시영통구",
@@ -107543,6 +107534,15 @@
               "area_m2": 59.9845,
               "current_price": 79266.66666666667,
               "trade_count": 186
+            },
+            {
+              "id": "ef573479b4",
+              "apt_name": "벽적골9단지주공",
+              "sigungu": "수원시영통구",
+              "dong_name": "영통동",
+              "area_m2": 59.39,
+              "current_price": 75312.5,
+              "trade_count": 312
             },
             {
               "id": "09fd33f98e",
@@ -107714,6 +107714,15 @@
               "area_m2": 49.76,
               "current_price": 62000.0,
               "trade_count": 119
+            },
+            {
+              "id": "bac121d66c",
+              "apt_name": "원천레이크파크",
+              "sigungu": "수원시영통구",
+              "dong_name": "원천동",
+              "area_m2": 59.99,
+              "current_price": 61800.0,
+              "trade_count": 113
             },
             {
               "id": "4e1f0a3905",
@@ -114933,7 +114942,7 @@
           "avg_36": 61969.117647058825,
           "compare_avg_recent": 78844.44444444445,
           "compare_avg_36": 61866.795484607974,
-          "cluster_avg": 114054.96,
+          "cluster_avg": 114171.36,
           "gap_pct": -15.95,
           "status": "undervalued",
           "trade_count": 22,
@@ -114956,48 +114965,48 @@
           ]
         },
         {
-          "id": "8011d1cf6c",
-          "apt_name": "산성역자이푸르지오1단지",
-          "sigungu": "성남시수정구",
-          "dong_name": "신흥동",
-          "area_m2": 59.98,
-          "current_price": 118366.66666666667,
-          "recent_avg": 118366.66666666667,
-          "avg_36": 109385.55555555555,
-          "compare_avg_recent": 143322.22222222225,
-          "compare_avg_36": 112522.85453743787,
-          "cluster_avg": 157959.46,
-          "gap_pct": -14.62,
+          "id": "300b88c7af",
+          "apt_name": "벽적골주공휴먼시아8단지",
+          "sigungu": "수원시영통구",
+          "dong_name": "영통동",
+          "area_m2": 59.99,
+          "current_price": 52000.0,
+          "recent_avg": 52871.42857142857,
+          "avg_36": 42490.78661307828,
+          "compare_avg_recent": 65148.21428571428,
+          "compare_avg_36": 44242.79888913804,
+          "cluster_avg": 114171.36,
+          "gap_pct": -14.88,
           "status": "undervalued",
-          "trade_count": 50,
-          "recent_3m_trades": 3,
-          "cluster_size": 37,
+          "trade_count": 204,
+          "recent_3m_trades": 18,
+          "cluster_size": 142,
           "compare": [
             {
-              "id": "a8ca5d141f",
-              "apt_name": "산성역자이푸르지오3단지",
-              "sigungu": "성남시수정구",
-              "dong_name": "신흥동",
-              "area_m2": 59.98,
-              "current_price": 136000.0,
-              "recent_avg": 136000.0,
-              "avg_36": 109661.16071428571,
-              "trade_count": 34,
+              "id": "324b6576a7",
+              "apt_name": "황골마을주공1",
+              "sigungu": "수원시영통구",
+              "dong_name": "영통동",
+              "area_m2": 59.99,
+              "current_price": 66987.5,
+              "recent_avg": 66296.42857142857,
+              "avg_36": 46281.4311116094,
+              "trade_count": 527,
               "corr": 0.933,
-              "hist_diff_pct": 3.4
+              "hist_diff_pct": 8.1
             },
             {
-              "id": "742bfef273",
-              "apt_name": "산성역포레스티아",
-              "sigungu": "성남시수정구",
-              "dong_name": "신흥동",
-              "area_m2": 59.84,
-              "current_price": 153000.0,
-              "recent_avg": 150644.44444444447,
-              "avg_36": 115384.54836059004,
-              "trade_count": 142,
-              "corr": 0.867,
-              "hist_diff_pct": 9.69
+              "id": "e2eec7f515",
+              "apt_name": "벽적골9단지주공",
+              "sigungu": "수원시영통구",
+              "dong_name": "영통동",
+              "area_m2": 49.26,
+              "current_price": 64000.0,
+              "recent_avg": 64000.0,
+              "avg_36": 42204.166666666664,
+              "trade_count": 37,
+              "corr": 0.924,
+              "hist_diff_pct": 8.67
             }
           ]
         }
@@ -115017,7 +115026,7 @@
               "avg_36": 37197.96296296296,
               "compare_avg_recent": 61186.666666666664,
               "compare_avg_36": 39202.93430335097,
-              "cluster_avg": 114054.96,
+              "cluster_avg": 114171.36,
               "gap_pct": -13.39,
               "status": "undervalued",
               "trade_count": 69,
@@ -115167,7 +115176,7 @@
               "avg_36": 61969.117647058825,
               "compare_avg_recent": 78844.44444444445,
               "compare_avg_36": 61866.795484607974,
-              "cluster_avg": 114054.96,
+              "cluster_avg": 114171.36,
               "gap_pct": -15.95,
               "status": "undervalued",
               "trade_count": 22,
@@ -115190,48 +115199,48 @@
               ]
             },
             {
-              "id": "09e68c00e3",
-              "apt_name": "한양수자인평촌리버뷰",
-              "sigungu": "안양시동안구",
-              "dong_name": "비산동",
-              "area_m2": 51.902,
-              "current_price": 69500.0,
-              "recent_avg": 69500.0,
-              "avg_36": 60111.21212121212,
-              "compare_avg_recent": 88333.33333333334,
-              "compare_avg_36": 64779.75840336134,
-              "cluster_avg": 99548.83,
-              "gap_pct": -14.11,
+              "id": "300b88c7af",
+              "apt_name": "벽적골주공휴먼시아8단지",
+              "sigungu": "수원시영통구",
+              "dong_name": "영통동",
+              "area_m2": 59.99,
+              "current_price": 52000.0,
+              "recent_avg": 52871.42857142857,
+              "avg_36": 42490.78661307828,
+              "compare_avg_recent": 65148.21428571428,
+              "compare_avg_36": 44242.79888913804,
+              "cluster_avg": 114171.36,
+              "gap_pct": -14.88,
               "status": "undervalued",
-              "trade_count": 46,
-              "recent_3m_trades": 2,
-              "cluster_size": 169,
+              "trade_count": 204,
+              "recent_3m_trades": 18,
+              "cluster_size": 142,
               "compare": [
                 {
-                  "id": "85e7d5e367",
-                  "apt_name": "은하수청구",
-                  "sigungu": "안양시동안구",
-                  "dong_name": "비산동",
-                  "area_m2": 55.44,
-                  "current_price": 86500.0,
-                  "recent_avg": 86500.0,
-                  "avg_36": 65200.0,
-                  "trade_count": 28,
-                  "corr": 0.942,
-                  "hist_diff_pct": 7.42
+                  "id": "324b6576a7",
+                  "apt_name": "황골마을주공1",
+                  "sigungu": "수원시영통구",
+                  "dong_name": "영통동",
+                  "area_m2": 59.99,
+                  "current_price": 66987.5,
+                  "recent_avg": 66296.42857142857,
+                  "avg_36": 46281.4311116094,
+                  "trade_count": 527,
+                  "corr": 0.933,
+                  "hist_diff_pct": 8.1
                 },
                 {
-                  "id": "68ab27bf89",
-                  "apt_name": "관악",
-                  "sigungu": "안양시동안구",
-                  "dong_name": "비산동",
-                  "area_m2": 59.4,
-                  "current_price": 90166.66666666667,
-                  "recent_avg": 90166.66666666667,
-                  "avg_36": 64359.516806722684,
-                  "trade_count": 62,
-                  "corr": 0.935,
-                  "hist_diff_pct": 9.48
+                  "id": "e2eec7f515",
+                  "apt_name": "벽적골9단지주공",
+                  "sigungu": "수원시영통구",
+                  "dong_name": "영통동",
+                  "area_m2": 49.26,
+                  "current_price": 64000.0,
+                  "recent_avg": 64000.0,
+                  "avg_36": 42204.166666666664,
+                  "trade_count": 37,
+                  "corr": 0.924,
+                  "hist_diff_pct": 8.67
                 }
               ]
             }
@@ -115297,7 +115306,7 @@
               "avg_36": 101108.63636363637,
               "compare_avg_recent": 136083.3333333333,
               "compare_avg_36": 99876.30385437002,
-              "cluster_avg": 114054.96,
+              "cluster_avg": 114171.36,
               "gap_pct": -13.36,
               "status": "undervalued",
               "trade_count": 58,
@@ -115343,12 +115352,12 @@
               "avg_36": 69255.05050505052,
               "compare_avg_recent": 91245.83333333334,
               "compare_avg_36": 67690.07786195286,
-              "cluster_avg": 113624.2,
+              "cluster_avg": 113602.08,
               "gap_pct": -12.46,
               "status": "undervalued",
               "trade_count": 31,
               "recent_3m_trades": 1,
-              "cluster_size": 216,
+              "cluster_size": 217,
               "compare": [
                 {
                   "id": "194bc3d3cf",
@@ -115486,12 +115495,12 @@
               "avg_36": 124520.57291666667,
               "compare_avg_recent": 152416.6666666667,
               "compare_avg_36": 122449.27248677249,
-              "cluster_avg": 113624.2,
+              "cluster_avg": 113602.08,
               "gap_pct": -10.49,
               "status": "undervalued",
               "trade_count": 36,
               "recent_3m_trades": 1,
-              "cluster_size": 216,
+              "cluster_size": 217,
               "compare": [
                 {
                   "id": "cb038de314",
@@ -115535,10 +115544,10 @@
               "current_price": 199000.0,
               "recent_avg": 199000.0,
               "avg_36": 179171.87500000003,
-              "compare_avg_recent": 208500.0,
-              "compare_avg_36": 168397.94934640522,
-              "cluster_avg": 114054.96,
-              "gap_pct": -10.95,
+              "compare_avg_recent": 210000.0,
+              "compare_avg_36": 168522.94934640522,
+              "cluster_avg": 114171.36,
+              "gap_pct": -11.56,
               "status": "undervalued",
               "trade_count": 21,
               "recent_3m_trades": 1,
@@ -115563,12 +115572,12 @@
                   "sigungu": "수원시영통구",
                   "dong_name": "이의동",
                   "area_m2": 84.55,
-                  "current_price": 212000.0,
-                  "recent_avg": 212000.0,
-                  "avg_36": 168101.38888888888,
-                  "trade_count": 22,
-                  "corr": 0.953,
-                  "hist_diff_pct": 7.16
+                  "current_price": 216500.0,
+                  "recent_avg": 215000.0,
+                  "avg_36": 168351.38888888888,
+                  "trade_count": 23,
+                  "corr": 0.951,
+                  "hist_diff_pct": 7.28
                 }
               ]
             },
@@ -115581,10 +115590,10 @@
               "current_price": 194000.0,
               "recent_avg": 194000.0,
               "avg_36": 167113.0787037037,
-              "compare_avg_recent": 213000.0,
-              "compare_avg_36": 167634.98015873015,
-              "cluster_avg": 114054.96,
-              "gap_pct": -8.61,
+              "compare_avg_recent": 214500.0,
+              "compare_avg_36": 167759.98015873015,
+              "cluster_avg": 114171.36,
+              "gap_pct": -9.17,
               "status": "undervalued",
               "trade_count": 50,
               "recent_3m_trades": 2,
@@ -115596,12 +115605,12 @@
                   "sigungu": "수원시영통구",
                   "dong_name": "이의동",
                   "area_m2": 84.55,
-                  "current_price": 212000.0,
-                  "recent_avg": 212000.0,
-                  "avg_36": 168101.38888888888,
-                  "trade_count": 22,
-                  "corr": 0.949,
-                  "hist_diff_pct": 5.93
+                  "current_price": 216500.0,
+                  "recent_avg": 215000.0,
+                  "avg_36": 168351.38888888888,
+                  "trade_count": 23,
+                  "corr": 0.951,
+                  "hist_diff_pct": 6.03
                 },
                 {
                   "id": "cb0cfde694",
@@ -115713,7 +115722,7 @@
               "avg_36": 168443.8725490196,
               "compare_avg_recent": 229000.0,
               "compare_avg_36": 179058.82352941178,
-              "cluster_avg": 114054.96,
+              "cluster_avg": 114171.36,
               "gap_pct": -5.1,
               "status": "undervalued",
               "trade_count": 34,
@@ -115885,7 +115894,7 @@
       "clusters": [
         {
           "size": 162,
-          "avg_current_price": 77380.55,
+          "avg_current_price": 77368.82,
           "members": [
             {
               "id": "fef30d6353",
@@ -116442,8 +116451,8 @@
               "sigungu": "해운대구",
               "dong_name": "좌동",
               "area_m2": 84.41,
-              "current_price": 53000.0,
-              "trade_count": 27
+              "current_price": 49900.0,
+              "trade_count": 28
             },
             {
               "id": "2f54212956",
@@ -116703,8 +116712,8 @@
               "sigungu": "해운대구",
               "dong_name": "좌동",
               "area_m2": 84.64,
-              "current_price": 55800.0,
-              "trade_count": 17
+              "current_price": 57000.0,
+              "trade_count": 18
             },
             {
               "id": "f6366578f4",
@@ -119062,7 +119071,7 @@
         },
         {
           "size": 213,
-          "avg_current_price": 69568.9,
+          "avg_current_price": 69559.98,
           "members": [
             {
               "id": "5d1a6579be",
@@ -120681,8 +120690,8 @@
               "sigungu": "해운대구",
               "dong_name": "좌동",
               "area_m2": 84.64,
-              "current_price": 55800.0,
-              "trade_count": 17
+              "current_price": 57000.0,
+              "trade_count": 18
             },
             {
               "id": "accec25d01",
@@ -120699,8 +120708,8 @@
               "sigungu": "해운대구",
               "dong_name": "좌동",
               "area_m2": 84.41,
-              "current_price": 53000.0,
-              "trade_count": 27
+              "current_price": 49900.0,
+              "trade_count": 28
             },
             {
               "id": "1accfa8b99",
@@ -121636,7 +121645,7 @@
         },
         {
           "size": 111,
-          "avg_current_price": 73868.45,
+          "avg_current_price": 73851.34,
           "members": [
             {
               "id": "25c77c3878",
@@ -122328,8 +122337,8 @@
               "sigungu": "해운대구",
               "dong_name": "좌동",
               "area_m2": 84.41,
-              "current_price": 53000.0,
-              "trade_count": 27
+              "current_price": 49900.0,
+              "trade_count": 28
             },
             {
               "id": "66bf5d8107",
@@ -122391,8 +122400,8 @@
               "sigungu": "해운대구",
               "dong_name": "좌동",
               "area_m2": 84.64,
-              "current_price": 55800.0,
-              "trade_count": 17
+              "current_price": 57000.0,
+              "trade_count": 18
             },
             {
               "id": "41ea7565c4",
@@ -126709,7 +126718,7 @@
           "avg_36": 44976.38888888889,
           "compare_avg_recent": 53075.0,
           "compare_avg_36": 46741.26984126984,
-          "cluster_avg": 69568.9,
+          "cluster_avg": 69559.98,
           "gap_pct": -3.27,
           "status": "market",
           "trade_count": 20,
@@ -126839,7 +126848,7 @@
               "avg_36": 44976.38888888889,
               "compare_avg_recent": 53075.0,
               "compare_avg_36": 46741.26984126984,
-              "cluster_avg": 69568.9,
+              "cluster_avg": 69559.98,
               "gap_pct": -3.27,
               "status": "market",
               "trade_count": 20,
@@ -126982,7 +126991,7 @@
               "avg_36": 60247.6923076923,
               "compare_avg_recent": 71458.33333333334,
               "compare_avg_36": 63883.15852490421,
-              "cluster_avg": 77380.55,
+              "cluster_avg": 77368.82,
               "gap_pct": -4.75,
               "status": "market",
               "trade_count": 39,
@@ -127033,7 +127042,7 @@
               "avg_36": 76082.12121212123,
               "compare_avg_recent": 86250.0,
               "compare_avg_36": 74826.23677248677,
-              "cluster_avg": 77380.55,
+              "cluster_avg": 77368.82,
               "gap_pct": -5.06,
               "status": "undervalued",
               "trade_count": 28,
@@ -127079,7 +127088,7 @@
               "avg_36": 101300.0,
               "compare_avg_recent": 118250.0,
               "compare_avg_36": 102732.43464052287,
-              "cluster_avg": 77380.55,
+              "cluster_avg": 77368.82,
               "gap_pct": -4.99,
               "status": "market",
               "trade_count": 25,
@@ -127176,7 +127185,7 @@
               "avg_36": 137424.24242424243,
               "compare_avg_recent": 153833.33333333334,
               "compare_avg_36": 130594.11764705883,
-              "cluster_avg": 77380.55,
+              "cluster_avg": 77368.82,
               "gap_pct": -9.89,
               "status": "undervalued",
               "trade_count": 17,

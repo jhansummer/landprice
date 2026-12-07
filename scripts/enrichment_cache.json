@@ -88886,7 +88886,12 @@
    "bank": 39,
    "academy": 249
   },
-  "school_score": 89
+  "school_score": 89,
+  "commute_transit": {
+   "gangnam": 60,
+   "gwanghwamun": 88,
+   "yeouido": 81
+  }
  },
  "37.597,126.769": {
   "infra": {
