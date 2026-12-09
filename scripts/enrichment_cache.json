@@ -108759,7 +108759,12 @@
    "bank": 62,
    "academy": 382
   },
-  "school_score": 77
+  "school_score": 77,
+  "commute_transit": {
+   "gangnam": 67,
+   "gwanghwamun": 59,
+   "yeouido": 41
+  }
  },
  "37.322,127.061": {
   "infra": {
@@ -128130,7 +128135,12 @@
    "bank": 46,
    "academy": 457
   },
-  "school_score": 83
+  "school_score": 83,
+  "commute_transit": {
+   "gangnam": 74,
+   "gwanghwamun": 65,
+   "yeouido": 47
+  }
  },
  "37.464,126.879": {
   "infra": {
@@ -247288,5 +247298,16 @@
    "academy": 29
   },
   "school_score": 67
+ },
+ "37.654,126.841": {
+  "infra": {
+   "mart": 3,
+   "conv": 39,
+   "school": 3,
+   "hospital": 54,
+   "bank": 28,
+   "academy": 86
+  },
+  "school_score": 77
  }
 }
