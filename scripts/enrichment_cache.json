@@ -247309,5 +247309,16 @@
    "academy": 86
   },
   "school_score": 77
+ },
+ "35.156,129.111": {
+  "infra": {
+   "mart": 3,
+   "conv": 65,
+   "school": 5,
+   "hospital": 92,
+   "bank": 32,
+   "academy": 152
+  },
+  "school_score": 78
  }
 }
