@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T07:28:41Z",
+  "updated_at": "2026-12-14T07:25:36Z",
   "current_month": "202612",
   "params": {
     "months": 36,
@@ -25910,7 +25910,7 @@
               "dong_name": "청량리동",
               "area_m2": 59.97,
               "current_price": 97000.0,
-              "trade_count": 44
+              "trade_count": 45
             },
             {
               "id": "87bb6c05e2",
@@ -63290,7 +63290,7 @@
               "dong_name": "청량리동",
               "area_m2": 59.97,
               "current_price": 97000.0,
-              "trade_count": 44
+              "trade_count": 45
             },
             {
               "id": "7fd05739ab",
@@ -73823,7 +73823,7 @@
               "dong_name": "청량리동",
               "area_m2": 59.97,
               "current_price": 97000.0,
-              "trade_count": 44
+              "trade_count": 45
             },
             {
               "id": "062a6ac706",
@@ -79547,7 +79547,7 @@
               "dong_name": "청량리동",
               "area_m2": 59.97,
               "current_price": 97000.0,
-              "trade_count": 44
+              "trade_count": 45
             },
             {
               "id": "8386c69c73",
@@ -83294,7 +83294,7 @@
               "dong_name": "청량리동",
               "area_m2": 59.97,
               "current_price": 97000.0,
-              "trade_count": 44
+              "trade_count": 45
             },
             {
               "id": "55efb43562",
@@ -95024,16 +95024,25 @@
         },
         {
           "size": 3,
-          "avg_current_price": 76300.0,
+          "avg_current_price": 76200.0,
           "members": [
+            {
+              "id": "cf87ee6475",
+              "apt_name": "수원 SK SKY VIEW",
+              "sigungu": "수원시장안구",
+              "dong_name": "정자동",
+              "area_m2": 59.952,
+              "current_price": 78700.0,
+              "trade_count": 44
+            },
             {
               "id": "e51dd95137",
               "apt_name": "수원 SK SKY VIEW",
               "sigungu": "수원시장안구",
               "dong_name": "정자동",
               "area_m2": 59.929,
-              "current_price": 75300.0,
-              "trade_count": 80
+              "current_price": 75000.0,
+              "trade_count": 82
             },
             {
               "id": "803d225cd4",
@@ -95043,15 +95052,6 @@
               "area_m2": 59.961,
               "current_price": 74900.0,
               "trade_count": 41
-            },
-            {
-              "id": "cf87ee6475",
-              "apt_name": "수원 SK SKY VIEW",
-              "sigungu": "수원시장안구",
-              "dong_name": "정자동",
-              "area_m2": 59.952,
-              "current_price": 78700.0,
-              "trade_count": 44
             }
           ]
         },
@@ -115728,7 +115728,7 @@
       "clusters": [
         {
           "size": 157,
-          "avg_current_price": 77678.97,
+          "avg_current_price": 77684.07,
           "members": [
             {
               "id": "fef30d6353",
@@ -116123,8 +116123,8 @@
               "sigungu": "해운대구",
               "dong_name": "우동",
               "area_m2": 84.5368,
-              "current_price": 103700.0,
-              "trade_count": 43
+              "current_price": 104500.0,
+              "trade_count": 44
             },
             {
               "id": "ddccfc914b",
@@ -118863,7 +118863,7 @@
         },
         {
           "size": 207,
-          "avg_current_price": 69815.91,
+          "avg_current_price": 69821.71,
           "members": [
             {
               "id": "5d1a6579be",
@@ -119096,8 +119096,8 @@
               "sigungu": "해운대구",
               "dong_name": "우동",
               "area_m2": 59.86,
-              "current_price": 56600.0,
-              "trade_count": 80
+              "current_price": 57000.0,
+              "trade_count": 81
             },
             {
               "id": "857e24653b",
@@ -119978,8 +119978,8 @@
               "sigungu": "해운대구",
               "dong_name": "우동",
               "area_m2": 84.5368,
-              "current_price": 103700.0,
-              "trade_count": 43
+              "current_price": 104500.0,
+              "trade_count": 44
             },
             {
               "id": "e4a24d321a",
@@ -121425,7 +121425,7 @@
         },
         {
           "size": 112,
-          "avg_current_price": 73968.96,
+          "avg_current_price": 73976.1,
           "members": [
             {
               "id": "25c77c3878",
@@ -122099,8 +122099,8 @@
               "sigungu": "해운대구",
               "dong_name": "우동",
               "area_m2": 84.5368,
-              "current_price": 103700.0,
-              "trade_count": 43
+              "current_price": 104500.0,
+              "trade_count": 44
             },
             {
               "id": "495b77d604",
@@ -126594,7 +126594,7 @@
               "avg_36": 44976.38888888889,
               "compare_avg_recent": 53075.0,
               "compare_avg_36": 46741.26984126984,
-              "cluster_avg": 69815.91,
+              "cluster_avg": 69821.71,
               "gap_pct": -3.27,
               "status": "market",
               "trade_count": 20,
@@ -126737,7 +126737,7 @@
               "avg_36": 60247.6923076923,
               "compare_avg_recent": 71458.33333333334,
               "compare_avg_36": 63883.15852490421,
-              "cluster_avg": 77678.97,
+              "cluster_avg": 77684.07,
               "gap_pct": -4.75,
               "status": "market",
               "trade_count": 39,
@@ -126788,7 +126788,7 @@
               "avg_36": 101300.0,
               "compare_avg_recent": 118250.0,
               "compare_avg_36": 102732.43464052287,
-              "cluster_avg": 77678.97,
+              "cluster_avg": 77684.07,
               "gap_pct": -4.99,
               "status": "market",
               "trade_count": 25,
@@ -126880,7 +126880,7 @@
               "avg_36": 98179.28571428572,
               "compare_avg_recent": 110600.0,
               "compare_avg_36": 98531.81818181818,
-              "cluster_avg": 77678.97,
+              "cluster_avg": 77684.07,
               "gap_pct": -4.04,
               "status": "market",
               "trade_count": 45,
@@ -126931,7 +126931,7 @@
               "avg_36": 137424.24242424243,
               "compare_avg_recent": 153833.33333333334,
               "compare_avg_36": 130594.11764705883,
-              "cluster_avg": 77678.97,
+              "cluster_avg": 77684.07,
               "gap_pct": -9.89,
               "status": "undervalued",
               "trade_count": 17,
