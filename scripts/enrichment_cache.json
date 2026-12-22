@@ -247320,5 +247320,38 @@
    "academy": 152
   },
   "school_score": 78
+ },
+ "37.612,126.929": {
+  "infra": {
+   "mart": 3,
+   "conv": 65,
+   "school": 7,
+   "hospital": 156,
+   "bank": 53,
+   "academy": 198
+  },
+  "school_score": 73
+ },
+ "37.742,126.498": {
+  "infra": {
+   "mart": 0,
+   "conv": 12,
+   "school": 2,
+   "hospital": 18,
+   "bank": 12,
+   "academy": 31
+  },
+  "school_score": 78
+ },
+ "35.554,129.348": {
+  "infra": {
+   "mart": 2,
+   "conv": 31,
+   "school": 4,
+   "hospital": 24,
+   "bank": 20,
+   "academy": 82
+  },
+  "school_score": 85
  }
 }
