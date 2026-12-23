@@ -247353,5 +247353,181 @@
    "academy": 82
   },
   "school_score": 85
+ },
+ "37.564,126.996": {
+  "infra": {
+   "mart": 0,
+   "conv": 144,
+   "school": 7,
+   "hospital": 159,
+   "bank": 171,
+   "academy": 128
+  },
+  "school_score": 69
+ },
+ "37.516,127.117": {
+  "infra": {
+   "mart": 3,
+   "conv": 69,
+   "school": 6,
+   "hospital": 129,
+   "bank": 43,
+   "academy": 280
+  },
+  "school_score": 79
+ },
+ "37.481,126.912": {
+  "infra": {
+   "mart": 1,
+   "conv": 86,
+   "school": 14,
+   "hospital": 127,
+   "bank": 49,
+   "academy": 146
+  },
+  "school_score": 67
+ },
+ "37.637,127.018": {
+  "infra": {
+   "mart": 2,
+   "conv": 105,
+   "school": 8,
+   "hospital": 162,
+   "bank": 62,
+   "academy": 120
+  },
+  "school_score": 67
+ },
+ "37.492,126.990": {
+  "infra": {
+   "mart": 6,
+   "conv": 59,
+   "school": 6,
+   "hospital": 204,
+   "bank": 52,
+   "academy": 375
+  },
+  "school_score": 89
+ },
+ "37.488,127.044": {
+  "infra": {
+   "mart": 4,
+   "conv": 73,
+   "school": 11,
+   "hospital": 190,
+   "bank": 67,
+   "academy": 237
+  },
+  "school_score": 92
+ },
+ "37.492,126.782": {
+  "infra": {
+   "mart": 5,
+   "conv": 105,
+   "school": 12,
+   "hospital": 143,
+   "bank": 63,
+   "academy": 221
+  },
+  "school_score": 71
+ },
+ "37.346,126.822": {
+  "infra": {
+   "mart": 1,
+   "conv": 45,
+   "school": 4,
+   "hospital": 25,
+   "bank": 15,
+   "academy": 51
+  },
+  "school_score": 55
+ },
+ "35.157,128.995": {
+  "infra": {
+   "mart": 0,
+   "conv": 28,
+   "school": 3,
+   "hospital": 10,
+   "bank": 23,
+   "academy": 35
+  },
+  "school_score": 78
+ },
+ "35.168,129.116": {
+  "infra": {
+   "mart": 1,
+   "conv": 61,
+   "school": 3,
+   "hospital": 104,
+   "bank": 42,
+   "academy": 124
+  },
+  "school_score": 83
+ },
+ "35.228,129.160": {
+  "infra": {
+   "mart": 1,
+   "conv": 14,
+   "school": 4,
+   "hospital": 23,
+   "bank": 12,
+   "academy": 28
+  },
+  "school_score": 72
+ },
+ "35.888,128.563": {
+  "infra": {
+   "mart": 1,
+   "conv": 30,
+   "school": 5,
+   "hospital": 47,
+   "bank": 29,
+   "academy": 50
+  },
+  "school_score": 67
+ },
+ "37.460,126.672": {
+  "infra": {
+   "mart": 0,
+   "conv": 92,
+   "school": 3,
+   "hospital": 98,
+   "bank": 38,
+   "academy": 85
+  },
+  "school_score": 69
+ },
+ "35.180,126.903": {
+  "infra": {
+   "mart": 2,
+   "conv": 35,
+   "school": 7,
+   "hospital": 41,
+   "bank": 30,
+   "academy": 68
+  },
+  "school_score": 72
+ },
+ "36.400,127.423": {
+  "infra": {
+   "mart": 1,
+   "conv": 5,
+   "school": 2,
+   "hospital": 5,
+   "bank": 7,
+   "academy": 7
+  },
+  "school_score": 78
+ },
+ "35.567,129.110": {
+  "infra": {
+   "mart": 1,
+   "conv": 11,
+   "school": 2,
+   "hospital": 7,
+   "bank": 7,
+   "academy": 44
+  },
+  "school_score": 80
  }
 }

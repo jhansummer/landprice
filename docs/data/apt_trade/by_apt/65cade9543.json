@@ -1,1 +1,1 @@
-{"trades":[["2021-10-29",11400],["2022-03-29",9000],["2022-09-30",9800]],"info":{"build_year":1989}}
+{"trades":[["2021-10-29",11400],["2022-03-29",9000],["2022-09-30",9800]],"info":{"build_year":1989,"subway":"돌고개","subway_line":"광주1호선","subway_walk_min":55,"scores":{"transport":6,"infra":100,"academy":22,"brand":50,"livability":29,"loc":37}}}
